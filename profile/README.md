@@ -1,0 +1,1 @@
+PartSwapDB (partswapdb.com) is a free cross-reference for OEM auto parts. Every record is checked against the manufacturer's dealer catalog before it goes live, so a part number shows exactly which vehicles it fits — no guessing, no copied listings. 99 verified parts across 31 platforms, growing weekly. https://www.partswapdb.com
